@@ -177,6 +177,10 @@ Do not use **Remove game** as an update or repair shortcut: it can remove Clubho
 
 Version 0.2 includes expanded support reports with graphics renderer and driver information, system and display details, clearer setup failures, and more log history. Support reports can be prepared and sent from the app's Support page. Successful uploads show a confirmation; a selectable local ZIP path is available for manual sharing if upload fails. Keep private databases, game files, account information and raw support archives out of public issues.
 
+## Credits
+
+Shot Shaper art for the swing chart: **Cor094**. Thank you!
+
 ## Buy me Coffee
 
 [Buy me Coffee](https://ko-fi.com/N4N32AC2LY)
