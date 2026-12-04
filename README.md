@@ -11,13 +11,14 @@
 <p align="center"><strong>Your GT collection starting in 1989</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases">Releases</a> &nbsp; | &nbsp;
+  <a href="https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/latest">Download</a> &nbsp; | &nbsp;
+  <a href="#release-history">Release history</a> &nbsp; | &nbsp;
   <a href="#getting-started">Setup guide</a> &nbsp; | &nbsp;
   <a href="SUPPORT.md">Support</a> &nbsp; | &nbsp;
   <a href="https://github.com/GTeeClubhouse/gtee-clubhouse-releases/issues">Report an issue</a>
 </p>
 
-GTee Clubhouse brings decades of arcade golf into one visual library. Browse your games, add supported originals, configure your controls, and launch from a desktop or cabinet. From the original GT Golf through GT Fore!, GT LIVE Nighthawk and GT LIVE Titan hardware, and more, Clubhouse brings game setup and everyday management into the same interface.
+GTee Clubhouse brings decades of arcade golf, and more, into one visual library. Browse your games, add supported originals, set up your controls once, and launch from a desktop or a cabinet. From the original GT Golf through GT Fore!, GT LIVE Nighthawk and GT LIVE Titan, plus Power Putt, Silver Strike bowling, Target Toss Pro and the bowling Classics, Clubhouse brings game setup and everyday management into the same interface, on NVIDIA and AMD Radeon graphics.
 
 ![GTee Clubhouse logo, main menu, and feature highlights over a tropical golf course](docs/images/github-social-preview-v3.jpg)
 
@@ -25,70 +26,138 @@ GTee Clubhouse brings decades of arcade golf into one visual library. Browse you
 
 GTee Clubhouse is a launcher for legally owned backup copies of your own software and games. No Incredible Technologies (IT) game software, game source code, or game data is distributed with this launcher, and no GT game source code is used to build it. We do not provide any games or game data. All backups are supplied by the user and must correspond to software and games they legally own; users are responsible for ensuring they have the right to use their backups.
 
-## New: every Golden Tee game on AMD Radeon graphics
+## Download: 0.4.3 Beta
 
-**For the first time, every Golden Tee game is supported on AMD GPU hardware.** The 0.3 Beta pre-release runs the whole library on AMD Radeon graphics as well as NVIDIA, with the same speed-ups, no changes to your game files and no extra setup.
+**0.4.3 Beta is the current release for Windows 10/11 x64 with an NVIDIA or AMD Radeon GPU.**
 
-[Download the 0.3 Beta pre-release installer](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/download/v0.3.0-beta/GTee-Clubhouse-0.3-Beta-Setup.exe) · [0.3 Beta release notes, checksum and source archive](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.3.0-beta)
+[Download the 0.4.3 Beta installer](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/download/v0.4.3-beta/GTee-Clubhouse-0.4.3-Beta-Setup.exe) · [0.4.3 Beta release notes, checksum and source archive](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.3-beta)
 
-Also new in 0.3 Beta:
+0.4.3 Beta installs over any earlier Beta (0.1 through 0.4.2) without removing your games, settings or saved progress. It includes everything in the releases below.
 
-- **Reset stuck session** in Session & diagnostics unlocks Play without reinstalling. Your games, settings and saved progress are kept.
-- Fixed: a game loaded, went back to the menu, and then the Play button stayed locked.
-- Fixed: games did not start on Windows set to a language other than English.
-- With Custom resolution off, the game uses your computer's display resolution.
-- Laptops with two graphics adapters: Clubhouse asks Windows to run games on the high-performance one.
-- Setup can update, repair or uninstall most locked installations when no game is running.
-- **Back up all databases** also backs up databases that still match the original.
+> **Windows Security warning (Trojan:Linux/Multiverze!rfn).** Since a Microsoft Defender update on December 1, 2026, Windows Security flags a file named **busybox-musl** that ships in 0.4, 0.4.1 and 0.4.2 and removes it. This is a false positive. Without the file, Power Putt LIVE 2012 and 2013 do not start, Arcade Collection cannot be played and Add Games fails. Because Defender also removes the file while those older installers run, use the **0.4.3 installer**: it no longer ships busybox-musl. If Clubhouse still reports a missing file after the update, run the 0.4.3 installer once more against the same folder. You do not need to restore the old file from Windows Security.
 
-0.3 Beta is a pre-release for testing and installs over 0.1, 0.2, 0.2.1 or 0.2.2 Beta without removing your games or settings. It includes everything in 0.2.2.
+## Release history
 
-## Download and release status
+Every release installs over the earlier ones and keeps your games, settings and saved databases. Full notes, checksums and source archives are on the [releases page](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases).
 
-**0.2.2 Beta is the current release for Windows 10/11 x64. It requires an NVIDIA GPU; for AMD Radeon graphics use the 0.3 Beta pre-release above.**
+### 0.4.3 Beta (December 2026): Windows Security fix
 
-[Download the 0.2.2 Beta installer](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/download/v0.2.2-beta/GTee-Clubhouse-0.2.2-Beta-Setup.exe) · [Release notes, checksum and source archive](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.2.2-beta)
+- Windows Security no longer removes a Clubhouse file (Trojan:Linux/Multiverze!rfn warning). Power Putt LIVE 2012 and 2013, Arcade Collection and Add Games work again.
 
-Includes a welcome screen and guided tour, Classic and Modern setup shortcuts, and controls for your mouse or trackball. Games, ROMs, CHDs and original databases are supplied separately. Read the [0.2 Beta requirements and installation notes](RELEASE-NOTES-BETA-0.2.md) and the [0.2.1 Beta](RELEASE-NOTES-BETA-0.2.1.md) and [0.2.2 Beta notes](RELEASE-NOTES-BETA-0.2.2.md) before installing.
+[0.4.3 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.3-beta)
 
-0.2.2 Beta restores the 3D grass in the rough in LIVE 2025 Nighthawk and LIVE TITAN 2023-2024, 2025 and 2026. It includes everything in 0.2.1 (less stutter in the newer LIVE editions and fixes for games that would not start or import) and installs over 0.2 or 0.2.1 Beta without removing your games or settings.
+### 0.4.2 Beta (November 2026): Raw Talk and Poker modes
 
-Start with the [setup guide below](#getting-started) to install Clubhouse and add your games.
+- **Raw Talk/Poker Enabled** in Global Game Settings, on by default: Raw Talk and the Poker and Vegas modes in Power Putt, Silver Strike, Target Toss Pro and Arcade Collection. Clubhouse sets them before every launch.
+- The four Global Game Settings checkboxes share one row. Unlock all clothing and Unlock all equipment are on for new installations.
+
+[0.4.2 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.2-beta)
+
+### 0.4.1 Beta (November 2026): fixes for the new games
+
+- Silver Strike Bowling (2004) no longer uses more and more memory until it closes.
+- Golden Tee LIVE 2007 no longer minimises itself on the first button press.
+- Golden Tee LIVE 2019 and newer, and TITAN, start with any game setting switched off.
+- Games that asked for money on their first start on a new database now begin in Free Play.
+- Buttons assigned to mouse buttons work in the Clubhouse menus.
+- Add games says which of your other games has a missing file.
+
+[0.4.1 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.1-beta)
+
+### 0.4 Beta (November 2026): fifteen more games and a cabinet front end
+
+- **Nine more arcade games:** Power Putt LIVE 2012 and 2013, five Silver Strike bowling games, and Target Toss Pro Bags and Lawn Darts & Bags. No money needed by default; Graphics Quality and AMD Radeon support as in the golf games.
+- **Six more Classics:** Capcom Bowling, Strata Bowling, three World Class Bowling games and Shuffleshot, with bezels and artwork.
+- **The Library is a front end:** pick a game and it plays. Two looks: **GTee Classic** (a poster wheel) and **GTee Modern** (a grid).
+- **Input Setup:** assign each control once, for Clubhouse and the games. Trackball browsing and an on-screen button guide; GTee Classic also works with a mouse or trackpad alone.
+- **Swing chart:** hold Fly-By during a shot to show it over the game.
+- **Profile initials** in Power Putt, Silver Strike and Target Toss Pro Bags; **Alt Club Change Left and Right** in every golf edition and the new games.
+- **Borderless window mode** for capture programs.
+- **Faster and lighter:** games start sooner with a shorter black screen, and Clubhouse uses far less processor while it waits.
+- **GTeeID:** an anonymous ID for your PC in bug reports.
+- Fixes include the AMD white golfer in LIVE 2025, Play locking after about 256 sessions, the hole overview in LIVE 2015 and 2016, and LIVE 2013, 2016 and 2018 refusing to start again.
+
+[0.4 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.0-beta)
+
+### 0.3 Beta (November 2026): every Golden Tee game on AMD Radeon graphics
+
+- **For the first time, every Golden Tee game runs on AMD Radeon graphics**, from the Classics through GT LIVE Nighthawk and GT LIVE Titan, with the same speed-ups as on NVIDIA and no changes to your game files.
+- **Reset stuck session** in Session & diagnostics unlocks Play without reinstalling.
+- Games start on Windows set to a language other than English; with Custom resolution off, games use your display's resolution.
+- Laptops with two graphics adapters run games on the high-performance one.
+- Setup can update, repair or uninstall most locked installations; **Back up all databases** covers every database.
+
+[0.3 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.3.0-beta)
+
+### 0.2.2 Beta (November 2026): 3D grass is back
+
+- 3D grass in the rough restored in LIVE 2025 Nighthawk and LIVE TITAN 2023-2024, 2025 and 2026.
+
+[0.2.2 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.2.2-beta)
+
+### 0.2.1 Beta (November 2026): less stutter
+
+- **Less stutter in LIVE Nighthawk and Titan games:** Clubhouse does much less work on the one CPU core these games depend on. On a Core i7-6700K, LIVE 2026 Titan went from about 16 to about 25 frames per second at the first tee.
+- Fixed "Database setup failed" when adding a game, Play returning to the menu on some PCs, and Clubhouse staying locked after a slow game exit (**Clear stuck session**).
+
+[0.2.1 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.2.1-beta)
+
+### 0.2 Beta (November 2026): better support reports
+
+- Support reports include the games' own logs, graphics and driver details, and clearer setup errors; a reminder after each game asks you to send your log.
+- Custom resolutions larger than the display are fitted to it; old session files are cleaned up automatically.
+- Clearer messages for incomplete game folders and mismatched Classic ROMs.
+
+[0.2 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.2.0-beta)
+
+### 0.1 Beta (November 2026): the first release
+
+- One visual library for Classic and Modern GT games, with a welcome screen and guided tour.
+- Modern game setup with automatic database preparation; integrated MAME for the Classics.
+- Keyboard, controller, mouse and trackball controls; fullscreen and second-screen marquee.
+- LaunchBox and Big Box export, database backup and restore, repair and uninstall.
+
+[0.1 release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.1.0-beta)
 
 ## Hardware requirements
 
 - **Windows 10/11 x64.**
-- **0.3 Beta pre-release: NVIDIA or AMD Radeon GPU. 0.2.2 Beta: NVIDIA GPU. Intel graphics are not supported.**
+- **An NVIDIA GPU or an AMD Radeon GPU. Intel graphics are not supported.**
 - At least 8 GB free for Clubhouse, plus space for your games, Play Cache, databases and backups. Setup also needs temporary space on the Windows drive.
 
 ## Main features
 
 | Feature | What you can do |
 | --- | --- |
-| One visual library | Browse Classic and Modern editions with game logos, scenery, artwork, sorting, and installed-game filtering. |
-| Welcome and guided tour | Start with Classic or Modern setup shortcuts, or follow a 35-step tour of the app. Reopen the tour from General app settings. |
-| Zero manual database setup | Let Clubhouse prepare supported Modern games and create their private databases during game setup. No separate database-server installation or manual SQL configuration is needed for the normal setup flow. |
+| A front end for your cabinet | Pick a game and it plays. Choose **GTee Classic**, a wheel of posters over each game's artwork, or **GTee Modern**, a grid of games. |
+| Welcome and guided tour | Start with the guided tour, or use the welcome screen's **Add Games** and **Theme** rows. Reopen the tour from General app settings. |
+| NVIDIA and AMD Radeon | Every Golden Tee game and the arcade games run on NVIDIA or AMD Radeon graphics, with no changes to your game files. |
+| Zero manual database setup | Clubhouse prepares supported Modern games and creates their private databases during game setup. No separate database-server installation or manual SQL configuration is needed. |
 | Add multiple games | Select complete game folders individually, select several at once, or scan a parent folder for supported editions. |
 | Classic games built in | Use the integrated MAME setup for the Classic library, with content checks, bezels, CRT effects, and other picture presets. Supply your own matching ROMs and CHDs. |
-| Controls for your setup | Configure keyboard, Xbox/XInput, and DirectInput button mappings, plus supported mouse or USB trackball input. Navigate the launcher with a controller. |
+| Input Setup | Assign each control once for Clubhouse and the games: keyboard, Xbox/XInput, DirectInput, mouse or USB trackball. Browse the Library with a trackball, with an on-screen button guide. |
+| Swing chart | Hold Fly-By during a shot to show a swing chart over the game. Position, size and your own image are in the Display settings. |
+| Home Edition and game modes | Play without money by default, unlock clothing and equipment, and turn on Raw Talk and the Poker modes from Global Game Settings. |
 | Global and per-game settings | Set shared defaults, then override supported options for individual editions. |
 | Graphics quality controls | Choose Very Low through Very High presets and supported Advanced adjustments for eligible Modern editions. |
-| Cabinet presentation | Use fullscreen display, customizable artwork and accent colors, and an optional marquee on a second display. |
-| Auto-export to LaunchBox | Export all or installed games with supplied metadata, artwork assets, and ready-to-use headless launch commands. Clubhouse creates the entries and organizes them in LaunchBox for use with LaunchBox and Big Box. |
+| Display modes | Fullscreen, Windowed or Borderless (for capture programs), customizable artwork and accent colors, and an optional marquee on a second display. |
+| Auto-export to LaunchBox | Export all or installed games with metadata, artwork and ready-to-use headless launch commands, for LaunchBox and Big Box. |
 | Backup and recovery | Back up and restore Modern databases individually or in batches, with recovery checks built into the workflow. |
-| Built-in diagnostics | Review setup readiness, check content, stop a background session, and prepare a support report from the app. |
+| Built-in diagnostics | Review setup readiness, reset a stuck session, and send a support report from the app, identified by your anonymous GTeeID. |
 
-## Able to play your full Library.
+## Able to play your full Library
 
 Clubhouse brings the full span of GT history into one place. Its catalog covers these families:
 
-| Family |
-| --- |
-| Early Classics |
-| Fore! |
-| GT LIVE Nighthawk |
-| GT LIVE Titan |
-| Additional games |
+| Family | Games |
+| --- | --- |
+| Early Classics | The original GT Golf and the early Golden Tee games, through the integrated MAME runtime |
+| Fore! | The Golden Tee Fore! editions |
+| GT LIVE Nighthawk | Golden Tee LIVE on Nighthawk hardware |
+| GT LIVE Titan | Golden Tee LIVE on Titan hardware |
+| Arcade games | Power Putt LIVE 2012 and 2013, Silver Strike bowling, Target Toss Pro, Arcade Collection |
+| Bowling Classics | Capcom Bowling, Strata Bowling, World Class Bowling and Shuffleshot |
+| Additional games | Further supported editions |
 
 Exact game versions matter. A catalog entry does not mean every revision or hardware configuration is qualified; check the applicable release notes for edition-specific requirements and known issues.
 
@@ -113,21 +182,21 @@ You do not need to install PostgreSQL separately, create database users, configu
 
 ### 1. Install Clubhouse
 
-Download and run **GTee-Clubhouse-0.2.2-Beta-Setup.exe**. Choose an empty, writable folder for Clubhouse and follow the installer prompts.
+Download and run **GTee-Clubhouse-0.4.3-Beta-Setup.exe**. For a fresh installation, choose an empty, writable folder. To update an earlier Beta, close Clubhouse and all games and choose the same installation folder.
 
 Allow at least 8 GB free for installation, plus room for game files, Play Cache, databases and backups. Setup also uses temporary space on the Windows drive. On exFAT, setup warns that temporary private sessions use Local AppData on the Windows drive; settings and saved databases remain in the chosen installation folder.
 
-Open **GTee Clubhouse.exe** after setup. Fresh installations start fullscreen and show the welcome screen; choose **Guided Tour**, **Classic**, **Modern** or **Close**. The runtime is bundled; no separate .NET or PostgreSQL installation is required.
+Open **GTee Clubhouse.exe** after setup. Fresh installations start fullscreen in the GTee Classic look and show the welcome screen: choose **Guided Tour**, or use its **Add Games** and **Theme** rows. The runtime is bundled; no separate .NET or PostgreSQL installation is required.
 
-You only need the Setup.exe file to install Clubhouse.
+You only need the Setup.exe file to install Clubhouse. The installer is not Windows Authenticode-signed and may show an unknown-publisher prompt; **SHA256SUMS.txt** on the release page lets you verify the download.
 
 ### 2. Add Modern games
 
 1. Open **Settings > Games & Databases**.
 2. Select **Add games** and choose your complete supported original game folder. Use Ctrl/Shift to select multiple folders, or scan their parent folder.
 3. Let Clubhouse finish content verification, Play Cache preparation, and database setup. The first setup can take time, depending on the game and drive.
-4. Review the reported status. Resolve missing or incompatible files before continuing.
-5. Return to **Library**, select the edition, and choose **Play** when it is ready.
+4. Review the reported status. Resolve missing or incompatible files before continuing. If a file is missing but present in one of your other games, the message says where to find it.
+5. Return to **Library** and pick the game to play.
 
 ### 3. Add Classic games
 
@@ -143,9 +212,9 @@ The Classic runtime and its routine configuration are integrated into Clubhouse;
 
 ### 4. Set your controls and display
 
-Use **Input & navigation** for launcher navigation, **Global Game Controls** for shared button mappings, and **Global Game Settings** for display and game defaults. Choose your trackball device or the appropriate mouse input mode, then adjust sensitivity to suit your setup.
+Use **Input Setup** to assign each control once: the same buttons work in Clubhouse and in the games. Start plays, Option goes back, Left and Right switch pages, and Exit leaves. Choose your trackball device or the appropriate mouse input mode, then adjust sensitivity to suit your setup.
 
-Use **Per-game settings** for supported edition-specific overrides. Classic picture filters, bezels, sensitivity, and volume are available under **MAME / Classics**. Modern graphics controls depend on the selected edition.
+Use **Global Game Settings** for display and game defaults, including Fullscreen, Windowed or Borderless mode, Unlock all clothing, Unlock all equipment, Disable Home Edition and Raw Talk/Poker Enabled. Use **Per-game settings** for supported edition-specific overrides. Classic picture filters, bezels, sensitivity, and volume are available under **MAME / Classics**. Switch between GTee Classic and GTee Modern in **General app**.
 
 ### 5. Connect your cabinet frontend
 
@@ -159,23 +228,26 @@ Review the overwrite/skip choice when matching entries already exist. Enable the
 
 ## Backups and updates
 
+To update, close Clubhouse and your games, then run the newest installer and choose the same installation folder. Your games, settings and saved databases are kept.
+
 If Clubhouse needs repair, close it and your games, then run the installer again and select the same installation folder.
 
 Uninstall through **Windows Settings > Apps > Installed apps**. Choose whether to keep your settings and databases or delete Clubhouse data and recovery backups. Original game folders outside the installation are preserved.
 
-**Restore Databases** lets you review matching backups before restoring them.
+**Back up all databases** saves every Modern game database; **Restore Databases** lets you review matching backups before restoring them. Keep a separate copy of important backups.
 
 Do not use **Remove game** as an update or repair shortcut: it can remove Clubhouse-owned progress, internal backups, and cache. Use the release's documented update or recovery process instead.
 
 ## Troubleshooting and support
 
+- **Windows Security reports Trojan:Linux/Multiverze!rfn:** this is a false positive on 0.4, 0.4.1 and 0.4.2. Install 0.4.3 over your installation, as described [above](#download-043-beta).
 - **A Modern game will not add:** Confirm that the full original folder matches a supported version and includes the required database backup and supporting content.
 - **A Classic game is unavailable:** Check its ROM, parent/BIOS, and CHD requirements in **MAME / Classics**, then select **Refresh**.
-- **Play is blocked by a previous session:** Open **Session & diagnostics** and use **Clear stuck session**. In 0.3 Beta, if Play stays locked, use **Reset stuck session**; your games, settings and saved progress are kept.
-- **Controls or graphics need adjustment:** Start with the documented defaults, check the selected input device and per-game overrides, and include your edition and settings when reporting a problem.
+- **Play is blocked by a previous session:** Open **Session & diagnostics** and use **Clear stuck session**. If Play stays locked, use **Reset stuck session**; your games, settings and saved progress are kept.
+- **Controls or graphics need adjustment:** Start with the documented defaults, check your assignments in **Input Setup** and any per-game overrides, and include your edition and settings when reporting a problem.
 - **You need help:** Read [SUPPORT.md](SUPPORT.md), check [existing issues](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/issues), and include your Clubhouse version, Windows version, game edition, and steps to reproduce the problem.
 
-Version 0.2 includes expanded support reports with graphics renderer and driver information, system and display details, clearer setup failures, and more log history. Support reports can be prepared and sent from the app's Support page. Successful uploads show a confirmation; a selectable local ZIP path is available for manual sharing if upload fails. Keep private databases, game files, account information and raw support archives out of public issues.
+Support reports can be prepared and sent from the app's **Send support** page. They include graphics renderer and driver information, system and display details, clear setup failures, the games' own logs from recent sessions, and your anonymous GTeeID. Successful uploads show a confirmation; a selectable local ZIP path is available for manual sharing if upload fails. After each game, Clubhouse reminds you to send your log; please send one after every session, good or bad. Keep private databases, game files, account information and raw support archives out of public issues.
 
 ## Credits
 
