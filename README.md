@@ -11,7 +11,7 @@
 <p align="center"><strong>Your GT collection starting in 1989</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/latest">Download</a> &nbsp; | &nbsp;
+  <a href="#download">Download</a> &nbsp; | &nbsp;
   <a href="#release-history">Release history</a> &nbsp; | &nbsp;
   <a href="#getting-started">Setup guide</a> &nbsp; | &nbsp;
   <a href="SUPPORT.md">Support</a> &nbsp; | &nbsp;
@@ -26,19 +26,56 @@ GTee Clubhouse brings decades of arcade golf, and more, into one visual library.
 
 GTee Clubhouse is a launcher for legally owned backup copies of your own software and games. No Incredible Technologies (IT) game software, game source code, or game data is distributed with this launcher, and no GT game source code is used to build it. We do not provide any games or game data. All backups are supplied by the user and must correspond to software and games they legally own; users are responsible for ensuring they have the right to use their backups.
 
-## Download: 0.4.3 Beta
+## ⛳ We’re going ONLINE with GTee Clubhouse!
 
-**0.4.3 Beta is the current release for Windows 10/11 x64 with an NVIDIA or AMD Radeon GPU.**
+**0.5.0 Beta brings ZedNET to GT LIVE 2021 (TITAN), GT LIVE 2026, GT PGA TOUR 2021 and GT PGA TOUR 2026.**
 
-[Download the 0.4.3 Beta installer](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/download/v0.4.3-beta/GTee-Clubhouse-0.4.3-Beta-Setup.exe) · [0.4.3 Beta release notes, checksum and source archive](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.4.3-beta)
+Play online rounds in **GT LIVE 2021 (TITAN)** and **GT LIVE 2026**. Both **PGA TOUR** editions support player check-in, with full online rounds still in development.
 
-0.4.3 Beta installs over any earlier Beta (0.1 through 0.4.2) without removing your games, settings or saved progress. It includes everything in the releases below.
+[Register your cabinet and link your player](#set-up-zednet), then look for the **ZedNET** badge in your Library.
 
-> **Windows Security warning (Trojan:Linux/Multiverze!rfn).** Since a Microsoft Defender update on December 1, 2026, Windows Security flags a file named **busybox-musl** that ships in 0.4, 0.4.1 and 0.4.2 and removes it. This is a false positive. Without the file, Power Putt LIVE 2012 and 2013 do not start, Arcade Collection cannot be played and Add Games fails. Because Defender also removes the file while those older installers run, use the **0.4.3 installer**: it no longer ships busybox-musl. If Clubhouse still reports a missing file after the update, run the 0.4.3 installer once more against the same folder. You do not need to restore the old file from Windows Security.
+
+## Download
+
+[**Download GTee Clubhouse for Windows**](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/latest) · [All releases and release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases)
+
+Choose the **Setup.exe** asset on the release page. Check the version shown there for availability. ZedNET requires **0.5.0 Beta** or later.
+
+Use Windows 10 or 11 x64 with an NVIDIA or AMD Radeon GPU. To update, close Clubhouse and your games and run Setup in the same installation folder. Your settings and saved databases stay in place.
+
+## Set up ZedNET
+
+Register the **cabinet** once on the Windows PC where you play. Your cabinet identity file identifies that PC. Your **player** signs in with a separate cardless ID and PIN.
+
+### Register your PC and get its cabinet file
+
+1. Open **Profile** on the PC you want to register. Choose **Register with ZedNet ↗**. Clubhouse fills in this PC’s GTee ID when available. If registration can’t identify the PC, check that **Settings** shows a GTee ID and reopen registration from **Profile**.
+2. Follow the browser prompts to create your player account or use your existing player and finish registering this Windows cabinet. The registration link expires after five minutes. If it expires, reopen it from **Profile**.
+3. Download the cabinet identity file (**.cid**) for this PC. Keep it private. In Clubhouse, open **Profile → Cabinet connection → Add CID file…** and select the downloaded file.
+4. Check for **CID ACCEPTED** and confirm **Network** is set to **ZedNet**. The green message confirms that Clubhouse accepted the file. You’ll check the connection when you sign in to a game.
+
+### Sign in to play
+
+1. To link your player, open **Profile → Player account**, enter your **Cardless player ID** and four-digit **PIN**, then choose **Link ZedNet player**. For automatic entry, check **Auto-Login (in-game)** before linking.
+2. Launch a game with the **ZedNET** badge. Choose **Enter Cardless ID** in the game, even with Auto-Login enabled. Enter your ID and PIN if prompted.
+
+On your first ZedNET launch, Clubhouse backs up your existing save in `User\Database Backups` before linking the game.
+
 
 ## Release history
 
 Every release installs over the earlier ones and keeps your games, settings and saved databases. Full notes, checksums and source archives are on the [releases page](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases).
+
+### 0.5.0 Beta
+
+- [ZedNET online play](#set-up-zednet) adds cabinet registration, cardless sign-in and automatic login.
+- **Silver Strike League Night** joins Games & Databases. Select the folder containing `LeagueNight-Landscape.exe` and `cabinet-controls.json`. Clubhouse uses your Input Setup bindings and launches Landscape. Run Portrait separately.
+- **Library preferences** now remember Installed, sort direction and Modern/Classic/All when you reopen Clubhouse.
+- **Runtime Engine 1.3** improves trackball handling, including rapid input from the Tankstick.
+- **Delay of Game** turns off automatically during supported sessions. Clubhouse restores the operator setting on exit.
+- **Game Settings** adds Difficulty for supported games and separate switches for Raw Talk and Poker. Input Setup adds a Test key for Classics.
+- **Database setup** gives slower drives more time. If a first import was interrupted, select **Needs setup → Retry database setup** when offered. Clubhouse checks whether it can safely move the unfinished copy aside before trying again.
+- **Profile** controls stay editable during unrelated runtime checks. Clubhouse also handles closed sessions more reliably when you start a game.
 
 ### 0.4.3 Beta (December 2026): Windows Security fix
 
@@ -155,13 +192,15 @@ Clubhouse brings the full span of GT history into one place. Its catalog covers 
 | Fore! | The Golden Tee Fore! editions |
 | GT LIVE Nighthawk | Golden Tee LIVE on Nighthawk hardware |
 | GT LIVE Titan | Golden Tee LIVE on Titan hardware |
-| Arcade games | Power Putt LIVE 2012 and 2013, Silver Strike bowling, Target Toss Pro, Arcade Collection |
+| Arcade games | Power Putt LIVE 2012 and 2013, Silver Strike bowling, Silver Strike League Night, Target Toss Pro, Arcade Collection |
 | Bowling Classics | Capcom Bowling, Strata Bowling, World Class Bowling and Shuffleshot |
 | Additional games | Further supported editions |
 
 Exact game versions matter. A catalog entry does not mean every revision or hardware configuration is qualified; check the applicable release notes for edition-specific requirements and known issues.
 
-## Zero manual database setup
+## Database setup and recovery
+
+To recover the save you had before linking a game, open **Games & Databases → Actions → Database → Restore offline DB**. Clubhouse removes the link on this PC and keeps a separate copy of your linked save.
 
 Adding a supported Modern game handles the routine preparation for you. Clubhouse checks the selected original files, prepares its Play Cache, and imports the required original database backup into a private database when one is missing.
 
@@ -182,7 +221,7 @@ You do not need to install PostgreSQL separately, create database users, configu
 
 ### 1. Install Clubhouse
 
-Download and run **GTee-Clubhouse-0.4.3-Beta-Setup.exe**. For a fresh installation, choose an empty, writable folder. To update an earlier Beta, close Clubhouse and all games and choose the same installation folder.
+Run the [Windows installer](#download). For a fresh installation, choose an empty, writable folder. To update an earlier Beta, close Clubhouse and all games and choose the same installation folder.
 
 Allow at least 8 GB free for installation, plus room for game files, Play Cache, databases and backups. Setup also uses temporary space on the Windows drive. On exFAT, setup warns that temporary private sessions use Local AppData on the Windows drive; settings and saved databases remain in the chosen installation folder.
 
@@ -194,7 +233,7 @@ You only need the Setup.exe file to install Clubhouse. The installer is not Wind
 
 1. Open **Settings > Games & Databases**.
 2. Select **Add games** and choose your complete supported original game folder. Use Ctrl/Shift to select multiple folders, or scan their parent folder.
-3. Let Clubhouse finish content verification, Play Cache preparation, and database setup. The first setup can take time, depending on the game and drive.
+3. For Silver Strike League Night, choose the Windows game folder in **Games & Databases**. Play Cache and both database columns show `n/a`. For other Modern games, let Clubhouse finish content verification, Play Cache preparation, and database setup. The first setup can take time, depending on the game and drive.
 4. Review the reported status. Resolve missing or incompatible files before continuing. If a file is missing but present in one of your other games, the message says where to find it.
 5. Return to **Library** and pick the game to play.
 
@@ -240,7 +279,7 @@ Do not use **Remove game** as an update or repair shortcut: it can remove Clubho
 
 ## Troubleshooting and support
 
-- **Windows Security reports Trojan:Linux/Multiverze!rfn:** this is a false positive on 0.4, 0.4.1 and 0.4.2. Install 0.4.3 over your installation, as described [above](#download-043-beta).
+- **Windows Security reports Trojan:Linux/Multiverze!rfn:** this is a false positive on 0.4, 0.4.1 and 0.4.2. Update to 0.4.3 or later using the [Windows installer](#download).
 - **A Modern game will not add:** Confirm that the full original folder matches a supported version and includes the required database backup and supporting content.
 - **A Classic game is unavailable:** Check its ROM, parent/BIOS, and CHD requirements in **MAME / Classics**, then select **Refresh**.
 - **Play is blocked by a previous session:** Open **Session & diagnostics** and use **Clear stuck session**. If Play stays locked, use **Reset stuck session**; your games, settings and saved progress are kept.
