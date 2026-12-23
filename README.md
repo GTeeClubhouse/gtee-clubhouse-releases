@@ -28,38 +28,38 @@ GTee Clubhouse is a launcher for legally owned backup copies of your own softwar
 
 ## ⛳ We’re going ONLINE with GTee Clubhouse!
 
-**0.5.0 Beta brings ZedNET to GT LIVE 2021 (TITAN), GT LIVE 2026, GT PGA TOUR 2021 and GT PGA TOUR 2026.**
+**0.5.0 Beta brings GTeeNET to FOUR GT GAMES.**
 
-Play online rounds in **GT LIVE 2021 (TITAN)** and **GT LIVE 2026**. Both **PGA TOUR** editions support player check-in, with full online rounds still in development.
+Play online rounds, editions support player check-in, with full online rounds still in development.
 
-[Register your cabinet and link your player](#set-up-zednet), then look for the **ZedNET** badge in your Library.
+[Register your cabinet and link your player](#set-up-gteenet), then look for the **GTeeNET** badge in your Library.
 
 
 ## Download
 
 [**Download GTee Clubhouse for Windows**](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/latest) · [All releases and release notes](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases)
 
-Choose the **Setup.exe** asset on the release page. Check the version shown there for availability. ZedNET requires **0.5.0 Beta** or later.
+Choose the **Setup.exe** asset on the release page. Check the version shown there for availability. GTeeNET requires **0.5.0 Beta** or later.
 
 Use Windows 10 or 11 x64 with an NVIDIA or AMD Radeon GPU. To update, close Clubhouse and your games and run Setup in the same installation folder. Your settings and saved databases stay in place.
 
-## Set up ZedNET
+## Set up GTeeNET
 
 Register the **cabinet** once on the Windows PC where you play. Your cabinet identity file identifies that PC. Your **player** signs in with a separate cardless ID and PIN.
 
 ### Register your PC and get its cabinet file
 
-1. Open **Profile** on the PC you want to register. Choose **Register with ZedNet ↗**. Clubhouse fills in this PC’s GTee ID when available. If registration can’t identify the PC, check that **Settings** shows a GTee ID and reopen registration from **Profile**.
+1. Open **Profile** on the PC you want to register. Choose **Register with Temporal Teeoff ↗**. Clubhouse fills in this PC’s GTee ID when available. If registration can’t identify the PC, check that **Settings** shows a GTee ID and reopen registration from **Profile**.
 2. Follow the browser prompts to create your player account or use your existing player and finish registering this Windows cabinet. The registration link expires after five minutes. If it expires, reopen it from **Profile**.
 3. Download the cabinet identity file (**.cid**) for this PC. Keep it private. In Clubhouse, open **Profile → Cabinet connection → Add CID file…** and select the downloaded file.
-4. Check for **CID ACCEPTED** and confirm **Network** is set to **ZedNet**. The green message confirms that Clubhouse accepted the file. You’ll check the connection when you sign in to a game.
+4. Check for **CID ACCEPTED** and confirm **Network** is set to **GTeeNET**. The green message confirms that Clubhouse accepted the file. You’ll check the connection when you sign in to a game.
 
 ### Sign in to play
 
-1. To link your player, open **Profile → Player account**, enter your **Cardless player ID** and four-digit **PIN**, then choose **Link ZedNet player**. For automatic entry, check **Auto-Login (in-game)** before linking.
-2. Launch a game with the **ZedNET** badge. Choose **Enter Cardless ID** in the game, even with Auto-Login enabled. Enter your ID and PIN if prompted.
+1. To link your player, open **Profile → Player account**, enter your **Cardless player ID** and four-digit **PIN**, then choose **Link GTeeNET player**. For automatic entry, check **Auto-Login (in-game)** before linking.
+2. Launch a game with the **GTeeNET** badge. Choose **Enter Cardless ID** in the game, even with Auto-Login enabled. Enter your ID and PIN if prompted.
 
-On your first ZedNET launch, Clubhouse backs up your existing save in `User\Database Backups` before linking the game.
+On your first GTeeNET launch, Clubhouse backs up your existing save in `User\Database Backups` before linking the game.
 
 
 ## Release history
@@ -68,7 +68,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 
 ### 0.5.0 Beta
 
-- [ZedNET online play](#set-up-zednet) adds cabinet registration, cardless sign-in and automatic login.
+- [GTeeNET online play](#set-up-gteenet) adds cabinet registration, cardless sign-in and automatic login.
 - **Silver Strike League Night** joins Games & Databases. Select the folder containing `LeagueNight-Landscape.exe` and `cabinet-controls.json`. Clubhouse uses your Input Setup bindings and launches Landscape. Run Portrait separately.
 - **Library preferences** now remember Installed, sort direction and Modern/Classic/All when you reopen Clubhouse.
 - **Runtime Engine 1.3** improves trackball handling, including rapid input from the Tankstick.
