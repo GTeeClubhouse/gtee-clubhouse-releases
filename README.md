@@ -67,6 +67,18 @@ On your first GTeeNET launch, Clubhouse backs up your existing save in `User\Dat
 
 Every release installs over the earlier ones and keeps your games, settings and saved databases. Full notes, checksums and source archives are on the [releases page](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases).
 
+### 0.5.2 Beta (hotfix for 0.5.1)
+
+- **Game removal.** Games & Databases now recognizes files created when you link a game to GTeeNET. Removing a game deletes its local Clubhouse saves. Export a backup first if you want to keep them.
+- **Controller focus.** Games linked to GTeeNET now use the same startup focus controls as other games, including when you play offline. This addresses a problem that could require a mouse click before controller buttons worked.
+
+### [0.5.1 Beta](https://github.com/GTeeClubhouse/gtee-clubhouse-releases/releases/tag/v0.5.1-beta)
+
+- Fixed an internal server issue affecting online play.
+- **Shot Shaper** moved from Fly-By to **Help**. Hold Help for one second to toggle the chart for the current game. Set the default in **Global Game Settings**.
+- Fixed Shot Shaper appearing during online player stats and disappearing after the first hole in GT LIVE 2026.
+- Fixed the delay before **Play** returned after leaving Arcade Collection. Clubhouse also remembers your selected editions.
+
 ### 0.5.0 Beta
 
 - [Play online with GTeeNET](#set-up-gteenet). Register your cabinet with **Temporal Teeoff**, then use cardless sign-in or automatic login in the game.
@@ -108,7 +120,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 - **Six more Classics:** Capcom Bowling, Strata Bowling, three World Class Bowling games and Shuffleshot, with bezels and artwork.
 - **The Library is a front end:** pick a game and it plays. Two looks: **GTee Classic** (a poster wheel) and **GTee Modern** (a grid).
 - **Input Setup:** assign each control once, for Clubhouse and the games. Trackball browsing and an on-screen button guide; GTee Classic also works with a mouse or trackpad alone.
-- **Shot Shaper** — In 0.5.1 Beta, hold **Help** for one second while aiming to toggle the swing chart. In 0.5.0 Beta, hold **Fly-By**.
+- **Shot Shaper** — In 0.5.1 Beta and later, hold **Help** for one second while aiming to toggle the swing chart. In 0.5.0 Beta, hold **Fly-By**.
 - **Profile initials** in Power Putt, Silver Strike and Target Toss Pro Bags; **Alt Club Change Left and Right** in every golf edition and the new games.
 - **Borderless window mode** for capture programs.
 - **Faster and lighter:** games start sooner with a shorter black screen, and Clubhouse uses far less processor while it waits.
@@ -174,7 +186,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 | Add multiple games | Select complete game folders individually, select several at once, or scan a parent folder for supported editions. |
 | Classic games built in | Use the integrated MAME setup for the Classic library, with content checks, bezels, CRT effects, and other picture presets. Supply your own matching ROMs and CHDs. |
 | Input Setup | Assign each control once for Clubhouse and the games: keyboard, Xbox/XInput, DirectInput, mouse or USB trackball. Browse the Library with a trackball, with an on-screen button guide. |
-| Swing chart | In 0.5.1 Beta, **Global Game Settings → Shot Shaper** sets the default for every launch. Hold **Help** for one second to toggle it for the current game. Tap **Help** for help. In 0.5.0 Beta, hold **Fly-By** to toggle the chart. Adjust its position, size and image in Display settings. |
+| Swing chart | In 0.5.1 Beta and later, **Global Game Settings → Shot Shaper** sets the default for every launch. Hold **Help** for one second to toggle it for the current game. Tap **Help** for help. In 0.5.0 Beta, hold **Fly-By** to toggle the chart. Adjust its position, size and image in Display settings. |
 | Home Edition and game modes | Play without money by default, unlock clothing and equipment, and turn on Raw Talk and the Poker modes from Global Game Settings. |
 | Global and per-game settings | Set shared defaults, then override supported options for individual editions. |
 | Graphics quality controls | Choose Very Low through Very High presets and supported Advanced adjustments for eligible Modern editions. |
