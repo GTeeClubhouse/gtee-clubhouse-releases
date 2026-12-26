@@ -30,9 +30,9 @@ GTee Clubhouse is a launcher for legally owned backup copies of your own softwar
 
 **0.5.0 Beta brings GTeeNET to FOUR GT GAMES.**
 
-Play online rounds, editions support player check-in, with full online rounds still in development.
+Two editions support full online rounds. The other two support player check-in while full online rounds are in development.
 
-[Register your cabinet and link your player](#set-up-gteenet), then look for the **GTeeNET** badge in your Library.
+[Register with Temporal Teeoff and link your account](#set-up-gteenet), then look for the **GTeeNET** badge in your Library.
 
 
 ## Download
@@ -45,22 +45,23 @@ Use Windows 10 or 11 x64 with an NVIDIA or AMD Radeon GPU. To update, close Club
 
 ## Set up GTeeNET
 
-Register the **cabinet** once on the Windows PC where you play. Your cabinet identity file identifies that PC. Your **player** signs in with a separate cardless ID and PIN.
+Register the **cabinet** once on the Windows PC where you play. Your cabinet identity file identifies that PC. Sign in to your **Temporal Teeoff account** with a separate cardless ID and PIN.
 
 ### Register your PC and get its cabinet file
 
-1. Open **Profile** on the PC you want to register. Choose **Register with Temporal Teeoff ↗**. Clubhouse fills in this PC’s GTee ID when available. If registration can’t identify the PC, check that **Settings** shows a GTee ID and reopen registration from **Profile**.
-2. Follow the browser prompts to create your player account or use your existing player and finish registering this Windows cabinet. The registration link expires after five minutes. If it expires, reopen it from **Profile**.
+1. Open **Profile** on the PC you want to register. Choose **Register with Temporal Teeoff ↗**. Clubhouse opens [Temporal Teeoff](https://temporalteeoff.com/) with this PC’s GTee ID. If the ID is missing, check **Settings** and reopen registration from **Profile**.
+2. Follow the browser prompts to create your Temporal Teeoff account or use your existing account and finish registering this Windows cabinet. The registration link expires after five minutes. If it expires, reopen it from **Profile**.
 3. Download the cabinet identity file (**.cid**) for this PC. Keep it private. In Clubhouse, open **Profile → Cabinet connection → Add CID file…** and select the downloaded file.
 4. Check for **CID ACCEPTED** and confirm **Network** is set to **GTeeNET**. The green message confirms that Clubhouse accepted the file. You’ll check the connection when you sign in to a game.
 
 ### Sign in to play
 
-1. To link your player, open **Profile → Player account**, enter your **Cardless player ID** and four-digit **PIN**, then choose **Link GTeeNET player**. For automatic entry, check **Auto-Login (in-game)** before linking.
+1. To link your account, open **Profile → Temporal Teeoff account**, enter your **Cardless player ID** and four-digit **PIN**, then choose **Link Temporal Teeoff account**. For automatic entry, check **Auto-Login (in-game)** before linking.
 2. Launch a game with the **GTeeNET** badge. Choose **Enter Cardless ID** in the game, even with Auto-Login enabled. Enter your ID and PIN if prompted.
 
-On your first GTeeNET launch, Clubhouse backs up your existing save in `User\Database Backups` before linking the game.
+Use **Temporal Teeoff Locker ↗**, **Temporal Teeoff Records ↗**, or **Temporal Teeoff Contests ↗** on Profile to open the website. Browser sign-in uses your cardless ID and PIN. **Unlink account** removes the link from Clubhouse.
 
+On your first GTeeNET launch, Clubhouse backs up your existing save in `User\Database Backups` before linking the game.
 
 ## Release history
 
@@ -68,7 +69,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 
 ### 0.5.0 Beta
 
-- [GTeeNET online play](#set-up-gteenet) adds cabinet registration, cardless sign-in and automatic login.
+- [Play online with GTeeNET](#set-up-gteenet). Register your cabinet with **Temporal Teeoff**, then use cardless sign-in or automatic login in the game.
 - **Silver Strike League Night** joins Games & Databases. Select the folder containing `LeagueNight-Landscape.exe` and `cabinet-controls.json`. Clubhouse uses your Input Setup bindings and launches Landscape. Run Portrait separately.
 - **Library preferences** now remember Installed, sort direction and Modern/Classic/All when you reopen Clubhouse.
 - **Runtime Engine 1.3** improves trackball handling, including rapid input from the Tankstick.
@@ -107,7 +108,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 - **Six more Classics:** Capcom Bowling, Strata Bowling, three World Class Bowling games and Shuffleshot, with bezels and artwork.
 - **The Library is a front end:** pick a game and it plays. Two looks: **GTee Classic** (a poster wheel) and **GTee Modern** (a grid).
 - **Input Setup:** assign each control once, for Clubhouse and the games. Trackball browsing and an on-screen button guide; GTee Classic also works with a mouse or trackpad alone.
-- **Swing chart:** hold Fly-By during a shot to show it over the game.
+- **Shot Shaper** — In 0.5.1 Beta, hold **Help** for one second while aiming to toggle the swing chart. In 0.5.0 Beta, hold **Fly-By**.
 - **Profile initials** in Power Putt, Silver Strike and Target Toss Pro Bags; **Alt Club Change Left and Right** in every golf edition and the new games.
 - **Borderless window mode** for capture programs.
 - **Faster and lighter:** games start sooner with a shorter black screen, and Clubhouse uses far less processor while it waits.
@@ -173,7 +174,7 @@ Every release installs over the earlier ones and keeps your games, settings and 
 | Add multiple games | Select complete game folders individually, select several at once, or scan a parent folder for supported editions. |
 | Classic games built in | Use the integrated MAME setup for the Classic library, with content checks, bezels, CRT effects, and other picture presets. Supply your own matching ROMs and CHDs. |
 | Input Setup | Assign each control once for Clubhouse and the games: keyboard, Xbox/XInput, DirectInput, mouse or USB trackball. Browse the Library with a trackball, with an on-screen button guide. |
-| Swing chart | Hold Fly-By during a shot to show a swing chart over the game. Position, size and your own image are in the Display settings. |
+| Swing chart | In 0.5.1 Beta, **Global Game Settings → Shot Shaper** sets the default for every launch. Hold **Help** for one second to toggle it for the current game. Tap **Help** for help. In 0.5.0 Beta, hold **Fly-By** to toggle the chart. Adjust its position, size and image in Display settings. |
 | Home Edition and game modes | Play without money by default, unlock clothing and equipment, and turn on Raw Talk and the Poker modes from Global Game Settings. |
 | Global and per-game settings | Set shared defaults, then override supported options for individual editions. |
 | Graphics quality controls | Choose Very Low through Very High presets and supported Advanced adjustments for eligible Modern editions. |
